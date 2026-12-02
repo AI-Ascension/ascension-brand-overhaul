@@ -1,0 +1,70 @@
+{
+ "outputs": {
+  "banner.png": {
+   "bytes": 37088,
+   "chips": [
+    {
+     "box": [
+      520,
+      243.0,
+      99.5,
+      38
+     ],
+     "kind": "key",
+     "source": "cli",
+     "text": "Node.js"
+    },
+    {
+     "box": [
+      631.5,
+      243.0,
+      122.8,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Runbooks"
+    },
+    {
+     "box": [
+      766.3,
+      243.0,
+      80.1,
+      38
+     ],
+     "kind": "attr",
+     "source": "cli",
+     "text": "Tests"
+    }
+   ],
+   "fingerprint": "81ff81dca39456a24b216901815ef9be7afe638c789e88c97bc53353c3a05ed1",
+   "icon_source": "cli",
+   "px": [
+    1280,
+    360
+   ],
+   "repository_id": 1359787764,
+   "scale": 1,
+   "sha256": "d33d7b410269b9d7a80790197f8c43d137ac4e73295b2e169df6e36f81a89c95",
+   "staged_description": {
+    "live_description_sha256": "01b7da41a5aac65d7c1acb0669fd77f275269a3a0a69bba3de00731454d92c7f",
+    "sha256": "06795cd7b3cddfa0ce91396b675f31f36d97e5dca4e6e1113fc30ac234b9f8ad",
+    "text": "Manage AI Ascension with its tracked configuration and operator runbooks."
+   }
+  },
+  "card.svg": {
+   "bytes": 25853,
+   "fingerprint": "81ff81dca39456a24b216901815ef9be7afe638c789e88c97bc53353c3a05ed1",
+   "repository_id": 1359787764,
+   "sha256": "39e44fad1511d9e0f2c2caf88dfb88ea770dd75971e99fae22eaae5ea32da431",
+   "staged_description": {
+    "live_description_sha256": "01b7da41a5aac65d7c1acb0669fd77f275269a3a0a69bba3de00731454d92c7f",
+    "sha256": "06795cd7b3cddfa0ce91396b675f31f36d97e5dca4e6e1113fc30ac234b9f8ad",
+    "text": "Manage AI Ascension with its tracked configuration and operator runbooks."
+   }
+  }
+ },
+ "schema": 1,
+ "skill_version": "1.0.0",
+ "standard": "ct-std-v1"
+}

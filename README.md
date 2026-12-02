@@ -1,3 +1,13 @@
+<!-- showcase:banner:start -->
+<p align="center">
+  <img src="docs/images/banner.png" alt="ascension-brand-overhaul by AI Ascension" width="100%">
+</p>
+<!-- showcase:banner:end -->
+
+<!-- showcase:nav:start -->
+**AI Ascension** · [All repositories](https://github.com/AI-Ascension) · [Docs](docs/) · [Contributing](https://github.com/AI-Ascension/.github/blob/main/CONTRIBUTING.md) · [Security](https://github.com/AI-Ascension/.github/blob/main/SECURITY.md)
+<!-- showcase:nav:end -->
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="brand/assets/github/ascension-brand-overhaul-banner-dark.png">
   <source media="(prefers-color-scheme: light)" srcset="brand/assets/github/ascension-brand-overhaul-banner-light.png">
@@ -65,3 +75,21 @@ The current artwork route is `user_authorized_root_image_tool`. Root authors and
 The map still covers 72 artwork families, three authentic evidence-media families and five historical/reference records across 16 surfaces. Genuine evidence is not synthesized, and legacy art remains reference/archive-only. Read [artwork access](brand/ART_ACCESS.md), [the actual acceptance record](execution/root-art-acceptance.json) and [remaining creative work](brand/remaining-artwork.json). Image generation resumed successfully after the historical service limit. Verified artwork does not itself authorize public downloads, deployment or distribution of this private archive.
 
 The current [private website artwork candidate](delivery/WEBSITE_CANDIDATE.md) is included as a restorable Git bundle; its source revision and review receipts are recorded separately from the existing public website draft PR.
+
+<!-- showcase:credit:start -->
+<!-- generated-by: github-showcase-skill v=1.0.0 std=ct-std-v1 -->
+<p align="center"><sub>README styled with <a href="https://github.com/CompleteTech-Skills/github-showcase-skill">github-showcase-skill</a> by CompleteTech LLC · <a href="https://github.com/CompleteTech-Skills/github-showcase-skill#quick-start">Get the skill</a></sub></p>
+<!-- showcase:credit:end -->
+
+<!-- showcase:footer:start -->
+<p align="center">
+  <a href="https://www.complete.tech">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo-dark.png">
+      <img src="https://raw.githubusercontent.com/CompleteTech-Skills/github-showcase-skill/main/assets/brand/logo.png" alt="CompleteTech LLC" width="200">
+    </picture>
+  </a>
+  <br>
+  Built by <a href="https://www.complete.tech">CompleteTech LLC</a> · Innovation at Every Integration
+</p>
+<!-- showcase:footer:end -->
